@@ -28,7 +28,26 @@ larpix-check-sensitivity -s <directory containing chip configurations> -c <chips
 ```
 cp <directory containing chip configurations>/*.json data/<date>/default_config/
 ```
-7. Collect data. Use option `-c` followed by a directory containing chip configurations to use non-default configurations. Use option `--global_threshold_correction` followed by an integer to adjust the global threshold on all chips by a specified amount. Default live time is 60 seconds and default number of collection periods is 1. Rate should be `n_enabled_channels * signal_trig_rate_Hz_per_channel + n_channels_with_ext_trig_enabled * ext_trig_rate_Hz` in Hz with excess rate caused by spurious triggers. For a 10cm TPC, the expected cosmic ray rate is approx 0.05Hz/channel assuming 100% efficiency.
+7. Test rate using configurations and modify as needed. Use option `-s` followed by a directory containing chip configurations to specify non-default configurations.
+```
+larpix-run -i -t <run time of test> -v
+```
+This command will configure chips and then collect data for the specified time. After data collection, you will be placed into an interactive python session with access to the `controller` variable which contains all chip configurations. From here, you can alter chip configurations using
+```
+chip = controller.get_chip(chip_id, io_chain) # get a particular chip
+chip.config.<config field> = <new value> # set a configuration field
+controller.write_configuration(chip) # write new configuration to chip
+```
+To ease testing of configurations, you can use the `pixel_report` function.
+```
+controller.run(1,'test configuration') # collect 1 second of data
+results = pixel_report(controller.reads[-1]) # extract useful information from previous read and print
+```
+To save the configurations, use the `store_chip_configurations` function.
+```
+store_chip_configurations(controller, board_info, <output directory>) # use force=True if you want to overwrite existing configurations
+```
+8. Collect data. Use option `-c` followed by a directory containing chip configurations to use non-default configurations. Use option `--global_threshold_correction` followed by an integer to adjust the global threshold on all chips by a specified amount. Default live time is 60 seconds and default number of collection periods is 1. Rate should be `n_enabled_channels * signal_trig_rate_Hz_per_channel + n_channels_with_ext_trig_enabled * ext_trig_rate_Hz` in Hz with excess rate caused by spurious triggers. For a 10cm TPC, the expected cosmic ray rate is approx 0.05Hz/channel assuming 100% efficiency.
 ```
 larpix-run -t <live time of each subrun> -n <number of data collection periods>
 ```
