@@ -1,5 +1,4 @@
-# v2 DAQ operation
-This is a guide to help you get started using Igor's v2 DAQ board with the larpix-control `ZMQ_IO` io protocol.
+This is a simple and very brief guide to help you get started using Igor's v2 DAQ board with the larpix-control `ZMQ_IO` io protocol. For more details on the DAQ see the documentation at https://github.com/kreslo/liblarpix_V4.1.
 ## Power up
 On our network, the DAQ board is assigned to an IP address of `10.0.1.6`. To login,
 ```
