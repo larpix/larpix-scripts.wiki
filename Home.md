@@ -3,8 +3,8 @@
 **To see a guide to installing LArPix-related software, go to:**
 [Installation of larpix software](https://github.com/samkohn/larpix-scripts/wiki/Installation-of-larpix-software)
 
-**To see a guide on how to run the LArPix v1 DAQ, go to:**
-[Operation of v1 DAQ with Raspberry Pi](https://github.com/samkohn/larpix-scripts/wiki/Operation-of-v1-DAQ-with-Raspberry-Pi)
+**To see a guide on how to run the LArPix v2 DAQ, go to:**
+[Operation of v2 DAQ](https://github.com/samkohn/larpix-scripts/wiki/Operation-of-the-v2-DAQ)
 
 **To see an overview of the logging path structure, go to:**
 [Log file path structure](https://github.com/samkohn/larpix-scripts/wiki/Log-file-path-structure)
