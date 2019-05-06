@@ -4,7 +4,7 @@ On our network, the DAQ board is assigned to an IP address of `10.0.1.6`. To log
 ```
 ssh ubuntu@10.0.1.6
 ```
-The super/user password is written on the board. In the `ubuntu` home directory, there are a collection of executables. For more information read the documentation at https://github.com/kreslo/liblarpix_V4.1. Check To run the data server (for reading packets on MOSI) and command server (for issuing command packets on MISO), run
+The super/user password is written on the board. In the `ubuntu` home directory, there are a collection of executables. For more information read the documentation at https://github.com/kreslo/liblarpix_V4.1. To run the data server (for reading packets on MOSI) and command server (for issuing command packets on MISO), run
 ```
 sudo ./setup
 ```
