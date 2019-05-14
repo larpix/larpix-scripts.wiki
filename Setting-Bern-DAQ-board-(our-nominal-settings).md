@@ -1,4 +1,4 @@
-# To copy from an existing drive (if you can plug both in simultaneously):
+## To copy from an existing drive (if you can plug both in simultaneously):
 Plug in both SD cards.
 Look up which drive is associated with each (using disk utility is easiest with mac OS). It should be something like `/dev/diskX`.
 Unmount any drives associated with the destination drive that may have been auto-mounted.
@@ -7,7 +7,7 @@ Then run
 This command may need to be run with root privileges.
 This will take ~30min or so to complete.
 
-# To copy from an existing drive (if you can't plug both in simultaneously):
+## To copy from an existing drive (if you can't plug both in simultaneously):
 Insert the source SD card and create an image of the drive using disk utility (mac).
 Eject source SD card and insert destination SD card.
 Unmount any drives associated with the destination drive that may have been auto-mounted.
@@ -18,7 +18,7 @@ Then run
 This command may need to be run with root privileges.
 This will take ~30min or so to complete.
 
-# To modify settings:
+## To modify settings:
 To set up the board with the basic settings that we typically use, modify the following files:
 `sudo nano /etc/hostname` -> set unique hostname to be associated with that DAQ server (`daq-srv#` is our naming convention)
 `sudo nano /etc/hosts` -> update with new hostname
