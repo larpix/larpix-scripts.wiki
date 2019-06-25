@@ -13,6 +13,12 @@ This command may need to be run with root privileges.
 
 This will take ~30min or so to complete.
 
+On a mac, you can consider running
+```
+pv -s 15G /dev/rdisk<source> | sudo dd bs=1m of=/dev/rdisk<destination>
+```
+for improved performance and an ETA.
+
 ## To copy from an existing drive (if you can't plug both in simultaneously):
 Insert the source SD card and create an image of the drive using disk utility (mac).
 
@@ -30,6 +36,12 @@ dd if=/dev/disk<image mount> of=/dev/disk<destination>
 This command may need to be run with root privileges.
 
 This will take ~30min or so to complete.
+
+On a mac, you can consider running
+```
+pv -s 15G /dev/disk<image mount> | sudo dd bs=1m of=/dev/rdisk<destination>
+```
+for improved performance and an ETA.
 
 ## To modify settings:
 To set up the board with the basic settings that we typically use, modify the following files:
