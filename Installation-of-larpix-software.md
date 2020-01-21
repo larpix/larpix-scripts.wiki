@@ -5,14 +5,14 @@ cd larpix
 ```
 2. Clone larpix-control repository and install
 ```
-git clone --branch dans-changes https://github.com/samkohn/larpix-control
+git clone --branch release https://github.com/larpix/larpix-control
 cd larpix-control
 pip install -e .
 cd ..
 ```
 3. Clone larpix-scripts repository
 ```
-git clone https://github.com/samkohn/larpix-scripts
+git clone https://github.com/larpix/larpix-scripts
 ```
 4. Clone larpix-geometry repository and install
 ```
